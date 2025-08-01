@@ -1,0 +1,12 @@
+[project]
+name = "fitness-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "langchain>=0.3.26",
+    "langchain-google-genai>=2.1.8",
+    "python-dotenv>=1.0.0",
+    "rich>=13.7.1",
+]

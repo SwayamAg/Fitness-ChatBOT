@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python version file
+.python-version
+
+# VS Code settings (optional, if you use workspace settings)
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Lock files
+uv.lock
